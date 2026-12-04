@@ -1,72 +1,64 @@
-<h1>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 760px)" srcset="./assets/hero-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.png">
-    <source media="(max-width: 760px)" srcset="./assets/hero-mobile.gif">
-    <img src="./assets/hero.gif" width="100%" alt="Gustavo Maquias — desenvolvimento de software. Um planeta violeta em pixel-art com uma pequena lua em órbita.">
-  </picture>
-</h1>
+<img src="./assets/hero.svg" width="100%" alt="Gustavo Maquias. Faço software para o meu próprio computador.">
 
-<p align="center">
-  Crio aplicações desktop e ferramentas para entender sistemas.<br>
-  Estudante de Análise e Desenvolvimento de Sistemas na UniFil.
-</p>
+Estudo **Análise e Desenvolvimento de Sistemas** na UniFil e aprendo do jeito que mais gosto: quando algo no meu PC me incomoda, eu construo a minha versão e coloco para rodar.
 
-<p align="center">
-  <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+<p>
   <a href="https://portfoliogustavomfg.vercel.app/">Portfólio</a> &nbsp;·&nbsp;
-  <a href="#vamos-conversar">Contato</a>
+  <a href="https://www.linkedin.com/in/gustavomfg/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:gustavomfgdev@gmail.com">E-mail</a>
 </p>
 
-<picture>
-  <source media="(max-width: 760px)" srcset="./assets/languages-mobile.png">
-  <img src="./assets/languages.png" width="100%" alt="Linguagens principais: Java e TypeScript. Rust: utilizado em projetos. Python: em aprendizado.">
-</picture>
+---
 
-**Aplicações** &nbsp; Electron · React · Node.js · HTML/CSS · APIs REST<br>
-**Dados** &nbsp; SQL · SQLite<br>
-**Ambiente** &nbsp; Linux · Git · GitHub
+## Meu PC, do login ao mascote
 
-## Projetos
+### `01` &nbsp;Entrar — [UMBRA](https://github.com/gustavomfg/UMBRA)
 
-<h3>
-  <a href="https://github.com/gustavomfg/NOCT">
-    <picture>
-      <source media="(max-width: 760px)" srcset="./assets/nocturne-mobile.png">
-      <img src="./assets/nocturne.png" width="100%" alt="NOCT — projetos, contexto e conhecimento. Arquivo de documentos em pixel-art com um núcleo lunar.">
-    </picture>
-  </a>
-</h3>
+<a href="https://github.com/gustavomfg/UMBRA"><img src="./assets/umbra.png" width="100%" alt="Tela de repouso do UMBRA: relógio e um planeta escuro com anéis violeta"></a>
 
-Um workspace desktop **local-first** para engenharia de software assistida por IA. Projetos, documentação e conhecimento persistente reunidos no mesmo lugar.
+A minha tela de login para Wayland, com autenticação de verdade (greetd + PAM). É a que abre quando ligo o computador.<br>
+<sub>Quickshell · QML · GLSL · Arch Linux</sub>
 
-A interface se comunica com os recursos nativos por **IPC tipado**. Sistemas de contexto e revisão ajudam a analisar software e produzir recomendações técnicas sob aprovação do desenvolvedor.
+### `02` &nbsp;Trabalhar — [NOCT](https://github.com/gustavomfg/NOCT)
 
-**Electron · React · TypeScript · SQLite · IPC**<br>
-[Explorar NOCT →](https://github.com/gustavomfg/NOCT)
+<a href="https://github.com/gustavomfg/NOCT"><img src="./assets/noct.png" width="100%" alt="NOCT no modo Revisar, tema escuro, com projetos de demonstração"></a>
 
-<h3>
-  <a href="https://github.com/gustavomfg/PULS">
-    <picture>
-      <source media="(max-width: 760px)" srcset="./assets/sysmon-mobile.png">
-      <img src="./assets/sysmon.png" width="100%" alt="PULS — um olhar sobre o sistema. Processador em pixel-art atravessado por um sinal de telemetria.">
-    </picture>
-  </a>
-</h3>
+O projeto em que mais acredito: um workspace desktop **local-first** para revisar, construir e documentar software com ajuda de IA. A IA propõe, eu aprovo.<br>
+<sub>Rust · Tauri · Leptos (WebAssembly) · SQLite</sub>
 
-Um monitor de sistemas para **Linux**, feito em Rust. Telemetria em tempo real de CPU, memória, GPU, rede, armazenamento, temperaturas e processos, direto no terminal.
+### `03` &nbsp;Pedir — [Ultron](https://github.com/gustavomfg/prototype-u01)
 
-Coleta, interpretação e visualização separadas, com histórico de métricas e inventário dinâmico de hardware. A leitura de GPU NVIDIA usa `nvidia-smi`, quando disponível.
+Um agente pessoal com memória e personalidade próprias. Ele só mexe no computador depois que eu permito, e os comandos rodam isolados.<br>
+<sub>Java · SQLite · OpenRouter · bubblewrap + Landlock</sub>
 
-**Rust · Ratatui · Crossterm · Linux**<br>
-[Explorar PULS →](https://github.com/gustavomfg/PULS)
+### `04` &nbsp;Acenar — controle por gestos
+
+Mouse, workspaces e digitação com a mão, pela webcam. Começa desarmado: nada é enviado antes de eu apertar espaço.<br>
+<sub>Python · MediaPipe · uinput · Hyprland &nbsp;|&nbsp; ainda só no meu PC</sub>
+
+### `05` &nbsp;Fazer companhia — [BATTY](https://github.com/gustavomfg/BATTY)
+
+<a href="https://github.com/gustavomfg/BATTY"><img src="./assets/batty.svg" align="right" width="150" alt="BATTY, o morcego em pixel-art"></a>
+
+Um morceguinho roxo em pixel-art, curioso e um pouco tímido. Chamo no terminal, ele olha o que mudou no repositório, fala alguma coisa e vai embora.<br>
+<sub>Rust · Bevy</sub>
+
+<br clear="right">
+
+---
+
+## Onde tudo isso roda
+
+```fish
+gustavo@pc ~> cat setup
+sistema    Linux
+janelas    Hyprland
+shell      fish
+gpu        RTX 4060
+teclado    Aula F75
+```
 
 ## Agora
 
-**Aprendendo Python** e cursando **Análise e Desenvolvimento de Sistemas na UniFil**, com conclusão prevista para março de 2028.
-
-Busco uma oportunidade de **estágio ou desenvolvimento júnior**. Português nativo e inglês intermediário.
-
-## Vamos conversar
-
-[LinkedIn](https://www.linkedin.com/in/gustavomfg/) &nbsp;·&nbsp; [Portfólio](https://portfoliogustavomfg.vercel.app/) &nbsp;·&nbsp; [E-mail](mailto:gustavomfgdev@gmail.com)
+Procurando **estágio ou vaga júnior em TI**, em desenvolvimento ou suporte técnico.<br>
+Se algo daqui te chamou atenção, [me chama](https://www.linkedin.com/in/gustavomfg/).
